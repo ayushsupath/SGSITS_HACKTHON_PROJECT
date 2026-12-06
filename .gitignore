@@ -1,13 +1,29 @@
 # Backend
+venv/
+.venv/
 backend/venv/
-backend/__pycache__/
-backend/**/__pycache__/
+backend/.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.env
 backend/.env
+!.env.example
 
 # Frontend
+node_modules/
 frontend/node_modules/
 frontend/dist/
+frontend/dist-ssr/
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+*.log
 
-# General
+# Editors & OS
+.vscode/
+.idea/
 .DS_Store
-*.pyc
+Thumbs.db
