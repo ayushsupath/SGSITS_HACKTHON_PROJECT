@@ -13,6 +13,7 @@ def get_current_user(
     credentials: HTTPAuthorizationCredentials = Depends(security),
     db: Session = Depends(get_db),
 ) -> User:
+    """Decode the Bearer JWT token and return the corresponding User record."""
     token = credentials.credentials
     payload = decode_access_token(token)
     user_id = payload.get("sub")
@@ -27,12 +28,14 @@ def get_current_user(
 
 
 def get_current_recruiter(current_user: User = Depends(get_current_user)) -> User:
+    """Ensure the authenticated user has the recruiter role."""
     if current_user.role != "recruiter":
         raise HTTPException(status_code=status.HTTP_403_FORBIDDEN, detail="Recruiter access required")
     return current_user
 
 
 def get_current_candidate(current_user: User = Depends(get_current_user)) -> User:
+    """Ensure the authenticated user has the candidate role."""
     if current_user.role != "candidate":
         raise HTTPException(status_code=status.HTTP_403_FORBIDDEN, detail="Candidate access required")
     return current_user

@@ -13,6 +13,7 @@ def get_match_analysis(
     job_description: str,
     required_skills: list[str],
 ) -> dict:
+    """Evaluate candidate-to-job fit using Gemini and return a structured match dict."""
     try:
         genai.configure(api_key=settings.GEMINI_API_KEY)
         model = genai.GenerativeModel("gemini-1.5-flash")
