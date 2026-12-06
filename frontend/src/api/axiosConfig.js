@@ -1,5 +1,9 @@
 import axios from 'axios'
 
+/**
+ * Shared Axios instance configured for the FastAPI backend.
+ * Automatically attaches the stored JWT Bearer token to outgoing requests.
+ */
 const api = axios.create({
   baseURL: 'http://localhost:8080',
   headers: {
