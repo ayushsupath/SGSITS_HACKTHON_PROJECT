@@ -14,10 +14,6 @@ import MyApplications from './pages/MyApplications'
 import RecruiterDashboardPage from './pages/RecruiterDashboard'
 import Register from './pages/Register'
 
-function RecruiterDashboardPlaceholder() {
-  return <h1>Recruiter Dashboard</h1>
-}
-
 function App() {
   return (
     <AuthProvider>
