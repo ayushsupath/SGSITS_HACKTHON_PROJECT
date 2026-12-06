@@ -48,6 +48,7 @@ export function AuthProvider({ children }) {
     localStorage.removeItem('token')
     localStorage.removeItem('role')
     localStorage.removeItem('user_id')
+    localStorage.removeItem('email')
     setUser(null)
   }
 
