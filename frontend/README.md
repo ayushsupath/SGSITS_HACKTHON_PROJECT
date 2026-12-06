@@ -1,8 +1,27 @@
-# React + Vite
+# Frontend — Candidate Matching Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React + Vite single-page application for candidates and recruiters.
 
-Currently, two official plugins are available:
+## Prerequisites
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Node.js 18+ and npm
+- Backend API running at `http://localhost:8080` (configured in `src/api/axiosConfig.js`)
+
+## Setup
+
+```bash
+npm install
+```
+
+## Available Scripts
+
+- `npm run dev` — Start the Vite development server (default `http://localhost:5173`)
+- `npm run build` — Build the production bundle into `dist/`
+- `npm run lint` — Run ESLint across the project
+- `npm run preview` — Preview the production build locally
+
+## Application Routes
+
+- `/login` and `/register` — Authentication for candidates and recruiters
+- `/candidate/dashboard` — Job browsing, candidate profile management, and application tracking
+- `/recruiter/dashboard` — Job posting, job management, candidate directory, and application review with AI match analysis
